@@ -1,5 +1,7 @@
 # A Lévy random drift destroys compactness for every confining power
 
+Zenodo: [doi:10.5281/zenodo.24069920](https://doi.org/10.5281/zenodo.24069920) (all versions).
+
 Yitzchak Shmalo
 
 Paper: [paper/main.pdf](paper/main.pdf) (LaTeX source in `paper/main.tex`).
